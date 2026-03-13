@@ -1,0 +1,74 @@
+[
+  {
+    "name": "张伟",
+    "age": 28,
+    "gender": "男",
+    "occupation": "软件工程师",
+    "hobby": ["编程", "篮球", "看电影"],
+    "intro": "热爱技术，喜欢钻研新技术，平时喜欢运动放松",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ZhangWei"
+  },
+  {
+    "name": "李娜",
+    "age": 25,
+    "gender": "女",
+    "occupation": "设计师",
+    "hobby": ["绘画", "摄影", "旅行"],
+    "intro": "从事UI设计工作，热爱艺术和美好事物",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=LiNa"
+  },
+  {
+    "name": "王强",
+    "age": 30,
+    "gender": "男",
+    "occupation": "产品经理",
+    "hobby": ["读书", "跑步", "下棋"],
+    "intro": "注重效率，喜欢有挑战性的工作和生活",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=WangQiang"
+  },
+  {
+    "name": "赵敏",
+    "age": 26,
+    "gender": "女",
+    "occupation": "数据分析师",
+    "hobby": ["瑜伽", "烘焙", "追剧"],
+    "intro": "喜欢数据分析，享受从数据中发现规律的乐趣",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ZhaoMin"
+  },
+  {
+    "name": "刘洋",
+    "age": 27,
+    "gender": "男",
+    "occupation": "前端开发",
+    "hobby": ["游戏", "音乐", "健身"],
+    "intro": "追求完美的前端界面，热爱游戏和音乐",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=LiuYang"
+  },
+  {
+    "name": "陈静",
+    "age": 24,
+    "gender": "女",
+    "occupation": "文案策划",
+    "hobby": ["写作", "咖啡", "社交"],
+    "intro": "文字爱好者，喜欢创意类工作",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ChenJing"
+  },
+  {
+    "name": "周涛",
+    "age": 29,
+    "gender": "男",
+    "occupation": "运营专员",
+    "hobby": ["篮球", "聚餐", "自驾游"],
+    "intro": "喜欢与人交流，热爱户外活动",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ZhouTao"
+  },
+  {
+    "name": "吴雪",
+    "age": 26,
+    "gender": "女",
+    "occupation": "测试工程师",
+    "hobby": ["园艺", "手工", "刷剧"],
+    "intro": "细心耐心，喜欢有规律的工作和生活",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=WuXue"
+  }
+]
